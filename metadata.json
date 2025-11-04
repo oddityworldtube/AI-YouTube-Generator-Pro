@@ -1,0 +1,5 @@
+{
+  "name": "AI YouTube Thumbnail Generator1",
+  "description": "An application that analyzes article text, suggests professional video titles, and generates a custom thumbnail image using AI.",
+  "requestFramePermissions": []
+}
