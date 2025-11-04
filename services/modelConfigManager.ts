@@ -3,7 +3,7 @@
 const MODEL_CONFIG_STORAGE_KEY = 'gemini_model_config';
 
 // FIX: Updated model list to adhere to latest guidelines.
-export const AVAILABLE_MODELS = ['gemini-2.5-flash', 'gemini-2.5-pro'] as const;
+export const AVAILABLE_MODELS = ['gemini-2.0-flash', 'gemini-2.5-flash', 'gemini-2.5-pro'] as const;
 export type AvailableModel = typeof AVAILABLE_MODELS[number];
 
 // FIX: Removed deprecated imagen model.
@@ -30,12 +30,12 @@ export type ModelConfig = {
     [K in TaskName]: K extends 'generateImage' ? AvailableImageModel : AvailableModel;
 };
 
-// FIX: Updated default models to gemini-2.5-flash for better performance and to align with guidelines.
+// FIX: Updated default models to gemini-2.0-flash for better performance and to align with guidelines.
 const DEFAULT_CONFIG: ModelConfig = {
-    analyzeArticle: 'gemini-2.5-flash',
-    regenerateSummary: 'gemini-2.5-flash',
-    generateShortTitles: 'gemini-2.5-flash',
-    getHighlightKeyword: 'gemini-2.5-flash',
+    analyzeArticle: 'gemini-2.0-flash',
+    regenerateSummary: 'gemini-2.0-flash',
+    generateShortTitles: 'gemini-2.0-flash',
+    getHighlightKeyword: 'gemini-2.0-flash',
     generateVoiceoverScript: 'gemini-2.5-pro',
     generateImage: 'pollinations.ai'
 };
